@@ -25,8 +25,8 @@ dateDay | 当前日期 | 22
 timeHour | 当前时间的小时 | 15
 timeMinute | 当前时间的分钟 | 29
 timeSecond | 当前时间的秒钟 | 03
-pageTitle | 当前页面的标题 | 7sDream/firelomo: 快速发送网页内容到 flomo 的火狐扩展
-pageUrl | 当前页面的链接 | https://github.com/7sDream/firelomo
+pageTitle | 当前页面的标题 | template · 7sDream/firelomo Wiki
+pageUrl | 当前页面的链接 | https://github.com/7sDream/firelomo/wiki/template
 
 ## 选中内容模板
 
